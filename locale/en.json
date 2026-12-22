@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Narrative Engine v0.2.2",
+    "description": "Re-anchors every turn with a compact card, retrieves lore cards by trigger words, keeps scene lifespan, and runs a three-way self-check (numbers, format, lifespan) so the model copies state instead of recalculating it."
+  }
+}

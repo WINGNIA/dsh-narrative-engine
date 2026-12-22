@@ -1,0 +1,17 @@
+# 叙事引擎：只插入自己的插件行，不替换任何官方组件。
+- insert:
+    - id: narrative-engine
+      name: '@local/dsh-narrative-engine'
+    - id: preset-narrative
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: narrative
+        name: '叙事模式'
+        description: '互动小说叙事引擎模式（随 dsh-narrative-engine 插件自动装卸，卸载后零残留）'
+        order: 60
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: ''
+              includeRuntimeContext: false

@@ -1,0 +1,41 @@
+{
+  "name": "@local/dsh-narrative-engine",
+  "version": "0.2.2",
+  "private": true,
+  "type": "module",
+  "description": "Program-held state for AI interactive fiction: anchor card every turn, card-network retrieval, scene lifespan, three-way self-check.",
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "engine.js",
+    "packs.js",
+    "version.js",
+    "scripts",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs tests/packs.test.mjs tests/runtime.test.mjs tests/version.test.mjs",
+    "check:version": "node scripts/check-version.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
