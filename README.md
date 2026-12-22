@@ -1,6 +1,22 @@
 # 叙事引擎 v0.2.2（0.2 修复版）
 
+**一个给 DeepSeek Harness（DSH）用的互动小说插件**：账本由程序持有，每轮贴「开机卡」、按触发词检索词条、按玩家回合推进场景寿命，并对上一轮做数字 / 格式 / 寿命三项自检——让模型写故事，不让它记账和算账。
+
 按 0.3 骨架长出来的可运行版。0.1 只管一本账，0.2 把「遗忘、黏滞、算错」这三件事各挂了一个机关。
+
+- 宿主：DeepSeek Harness，兼容范围 `^0.3.0-rc.4`（见 `package.json` 的 `engines.dsh`）
+- 许可证：MIT（[LICENSE](LICENSE)）
+- 发布：[Releases](https://github.com/WINGNIA/dsh-narrative-engine/releases)
+
+## 安装
+
+1. 打开 [Releases · v0.2.2](https://github.com/WINGNIA/dsh-narrative-engine/releases/tag/v0.2.2)，下载 `dsh-narrative-engine-v0.2.2.zip` 并解压；也可以点仓库绿色的 **Code → Download ZIP**（内容相同，只是大了点）。解压后是 `dsh-narrative-engine-v0.2.2/`，里面直接有 `package.json`。
+2. 在 DSH 的插件管理里选 **添加插件 / Add plugin**，指向解压出来的那个目录。
+3. 新建一个会话，在顶部模式选择里选 **叙事模式**。
+4. 第一次进来是「开局问答」：答完 世界 / 你是谁 / 身边那个人 / 基调，模型会调用 `setup` 开第一轮。
+
+> 本项目没有发布到 npm，安装走 GitHub Release 下载 + 本地目录添加。
+> 这个插件只在「叙事模式」下工作；标准模式、聊天模式下它是安静的。
 
 ---
 
@@ -380,3 +396,12 @@ pre-step 万一没跑到，系统提示里的那段短锚定（身份 / 现在 /
 2. **进入端口**：让玩家能直接改包，不用去翻 JSON
 
 但按 0.3 最小可运行版的说法——先跑十轮，用那张表数据决定改哪里。这三样现在都能验，别急着加第四样。
+
+---
+
+## 参与、反馈、许可
+
+- 报告 bug / 提建议：用 [Issues](https://github.com/WINGNIA/dsh-narrative-engine/issues) 里的模板。
+- 想改代码：先看 [CONTRIBUTING.md](CONTRIBUTING.md)；跑测试用 `npm test` 或上面「验证」里的 `node --test` 命令。
+- 参与本项目即表示同意 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
+- 本项目采用 [MIT License](LICENSE)。

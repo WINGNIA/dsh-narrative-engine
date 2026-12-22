@@ -5,6 +5,14 @@
   "type": "module",
   "description": "Program-held state for AI interactive fiction: anchor card every turn, card-network retrieval, scene lifespan, three-way self-check.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WINGNIA/dsh-narrative-engine.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WINGNIA/dsh-narrative-engine/issues"
+  },
+  "homepage": "https://github.com/WINGNIA/dsh-narrative-engine#readme",
   "engines": {
     "dsh": "^0.3.0-rc.4"
   },
